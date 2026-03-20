@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dooh Vote</title>
+    <!-- Pretendard Font -->
+    <link rel="stylesheet" as="style" crossorigin
+        href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <link rel="shortcut icon" href="/favicon.png?v=2" type="image/x-icon">
+    <link rel="icon" href="/favicon.png?v=2" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <div class="app-container">
+        <header>
+            <h1>Vote 🗳️</h1>
+            <div class="voter-info">
+                <input type="text" id="voterName" placeholder="참여자 이름입력">
+            </div>
+        </header>
+
+        <main id="mainContent">
+            <!-- Vote Section -->
+            <section id="voteSection" class="content-section">
+                <div id="studentCards" class="student-cards-grid">
+                    <!-- Cards will be injected here -->
+                </div>
+
+                <div class="action-footer">
+                    <button id="submitVoteBtn" class="btn btn-primary" disabled>
+                        🚀 투표 결과 전송하기
+                    </button>
+                </div>
+
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <span class="company-logo">💠</span>
+                <p>Dooh Vote</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

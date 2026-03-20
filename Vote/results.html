@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dooh Vote - 결과</title>
+    <!-- Pretendard Font -->
+    <link rel="stylesheet" as="style" crossorigin
+        href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- html2canvas -->
+    <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+    <link rel="shortcut icon" href="/favicon.png?v=2" type="image/x-icon">
+    <link rel="icon" href="/favicon.png?v=2" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .back-btn {
+            display: inline-block;
+            margin-bottom: 2rem;
+            color: var(--accent);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .back-btn:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <div class="app-container">
+        <header>
+            <div class="header-top" style="display: flex; justify-content: space-between; align-items: center;">
+                <h1>투표 결과 🏆</h1>
+                <div class="header-actions" data-html2canvas-ignore>
+                    <button id="screenshotBtn" class="btn btn-primary"
+                        style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">
+                        📷 SAVE IMAGE
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <main id="mainContent">
+
+
+            <section id="resultsSection" class="content-section">
+                <div class="ranking-board">
+                    <div id="topThreeSection">
+                        <h2>🏆 리더보드 (TOP 3)</h2>
+                        <div id="topThree" class="top-three-container">
+                            <!-- Top 3 cards -->
+                        </div>
+                    </div>
+
+                    <div class="card chart-card">
+                        <h2>📊 인원별 평균점수</h2>
+                        <div class="chart-container">
+                            <canvas id="resultsChart"></canvas>
+                        </div>
+                    </div>
+
+                    <div class="full-list card">
+                        <table id="resultsTable">
+                            <thead>
+                                <tr>
+                                    <th>순위</th>
+                                    <th>이름</th>
+                                    <th>평균 점수</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <!-- Rows injected here -->
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <div class="card participants-card">
+                        <h2>👥 투표 참여 인원 (<span id="voterCount">0</span>명)</h2>
+                        <div id="voterList" class="voter-tags">
+                            <!-- Voter names will be injected here -->
+                        </div>
+                        <div class="admin-reset-area" data-html2canvas-ignore>
+                            <button id="resetVotesBtn" class="btn-reset-small">🧹 투표 데이터 초기화</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <span class="company-logo">💠</span>
+                <p>Dooh Vote</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="results.js"></script>
+</body>
+
+</html>

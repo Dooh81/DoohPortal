@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lot - Premium Student Lottery</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Inter & Outfit -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Outfit:wght@500;800&display=swap"
+        rel="stylesheet">
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <!-- Canvas Confetti -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+    <div class="glass-container">
+        <header>
+            <h1 class="logo">LOT</h1>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <div class="controls-wrapper">
+                    <div class="input-group">
+                        <label for="countInput">추첨 인원수</label>
+                        <input type="number" id="countInput" min="1" value="1">
+                    </div>
+                    <button id="drawBtn" class="draw-button">
+                        <span class="btn-text">추첨하기</span>
+                        <div class="btn-glow"></div>
+                    </button>
+                </div>
+            </div>
+
+            <div class="display-section">
+                <div id="rouletteContainer" class="roulette-container">
+                    <div id="rouletteRail" class="roulette-rail">
+                        <!-- Student cards will be injected here -->
+                    </div>
+                    <div class="roulette-pointer"></div>
+                </div>
+                <!-- Area for winners to appear during the process -->
+                <div id="liveWinnerList" class="live-winner-list"></div>
+            </div>
+
+            <div id="resultOverlay" class="result-overlay hidden">
+                <div class="result-content">
+                    <h2>FINISH!</h2>
+                    <div id="winnerList" class="winner-list"></div>
+                    <button id="closeResult" class="close-btn">CLOSE</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Hidden audio elements for game feel -->
+    <audio id="spinSfx" src="https://assets.mixkit.co/active_storage/sfx/2004/2004-preview.mp3"></audio>
+    <audio id="winSfx" src="https://assets.mixkit.co/active_storage/sfx/2012/2012-preview.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random</title>
+    <!-- Pretendard Font -->
+    <link rel="stylesheet" as="style" crossorigin
+        href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <!-- Confetti Library (Global) -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.3/dist/confetti.browser.min.js"></script>
+    <script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <div class="glass-container">
+        <header>
+            <h1 class="logo">Random</h1>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <!-- Integrated management through Portal -->
+                <button id="shuffleBtn" class="draw-button">
+                    <span class="btn-text">START SHUFFLE</span>
+                    <span class="btn-glow"></span>
+                </button>
+            </div>
+
+            <div class="display-section">
+                <div id="studentList" class="student-list">
+                    <!-- Chips will be injected here -->
+                </div>
+            </div>
+
+            <div id="resultArea" class="result-area hidden">
+                <div class="result-header">
+                    <h2>ORDER RESULTS</h2>
+                    <button id="screenshotBtn" class="load-btn" data-html2canvas-ignore
+                        style="font-size: 0.9rem; padding: 8px 15px;">📷 SAVE
+                        IMAGE</button>
+                </div>
+                <div id="resultList" class="result-list">
+                    <!-- Results will be injected here -->
+                </div>
+                <button id="resetResultBtn" class="close-btn" data-html2canvas-ignore
+                    style="margin-top: 20px;">RESET</button>
+            </div>
+        </main>
+    </div>
+
+    <!-- Roulette Modal for Shuffle Count -->
+    <div id="rouletteOverlay" class="roulette-overlay hidden">
+        <div class="roulette-modal">
+            <div class="roulette-title">DETERMINING SHUFFLE COUNT</div>
+            <div class="roulette-container">
+                <div id="rouletteWheel" class="roulette-wheel"></div>
+                <div class="roulette-marker"></div>
+            </div>
+            <div id="rouletteStatus" class="roulette-status">Spinning...</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+
+
+</html>

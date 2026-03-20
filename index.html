@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dooh Portal - Integrated Hub</title>
+    <!-- Pretendard Font -->
+    <link rel="stylesheet" as="style" crossorigin
+        href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <link rel="shortcut icon" href="/favicon.png?v=2" type="image/x-icon">
+    <link rel="icon" href="/favicon.png?v=2" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="background-effects">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <div class="header-left">
+                <p class="sub-title">Integrated Workspace</p>
+                <h1 class="main-title">Dooh Portal</h1>
+            </div>
+            <div class="header-right">
+                <button id="manageListBtn" class="btn-manage">
+                    <span>⚙️</span> 명단 관리
+                </button>
+            </div>
+        </header>
+
+        <main class="portal-grid">
+            <a href="Lot/" class="portal-card">
+                <div class="card-top">
+                    <div class="icon">🎡</div>
+                    <div class="arrow">➜</div>
+                </div>
+                <div class="card-content">
+                    <h2>랜덤 돌리기</h2>
+                    <p>몰입감 넘치는 애니메이션과 함께 공정하게 당첨자를 선정합니다.</p>
+                </div>
+            </a>
+
+            <a href="Random/" class="portal-card">
+                <div class="card-top">
+                    <div class="icon">🔢</div>
+                    <div class="arrow">➜</div>
+                </div>
+                <div class="card-content">
+                    <h2>발표 순번 정하기</h2>
+                    <p>발표 순서를 공정하고 빠르게 무작위로 생성합니다.</p>
+                </div>
+            </a>
+
+            <a href="Vote/" class="portal-card">
+                <div class="card-top">
+                    <div class="icon">🗳️</div>
+                    <div class="arrow">➜</div>
+                </div>
+                <div class="card-content">
+                    <h2>실시간 투표</h2>
+                    <p>참가자들의 의견을 수집하고 결과를 즉석에서 분석합니다.</p>
+                </div>
+                <div class="card-stats">
+                    <div id="voter-count-widget" class="stat-item">참여 <span>--명</span></div>
+                </div>
+            </a>
+
+            <a href="TeamMatching/" class="portal-card">
+                <div class="card-top">
+                    <div class="icon">👥</div>
+                    <div class="arrow">➜</div>
+                </div>
+                <div class="card-content">
+                    <h2>팀 매칭 시스템</h2>
+                    <p>드래그 앤 드롭으로 창의적이고 균형 잡힌 팀을 구성합니다.</p>
+                </div>
+            </a>
+        </main>
+
+        <footer>
+            <p>© 2026 Dooh Workspace. All tools integrated on Oracle Cloud.</p>
+        </footer>
+    </div>
+
+    <!-- Student List Management Modal -->
+    <div id="listModal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <h2>👥 학생 명단 관리</h2>
+            <p>여기에 입력한 명단은 모든 도구에 즉시 반영됩니다.</p>
+            <textarea id="listTextarea" placeholder="학생 이름을 줄바꿈으로 구분하여 입력하세요..."></textarea>
+            <div class="modal-actions">
+                <button id="loadBtn" class="btn-secondary">📂 파일 불러오기</button>
+                <input type="file" id="fileInput" accept=".md,.txt" style="display: none;">
+                <button id="saveListBtn" class="btn-primary">✅ 저장하기</button>
+                <button id="closeListBtn" class="btn-text">닫기</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dooh Vote - Team Matcher</title>
+    <!-- Pretendard Font -->
+    <link rel="stylesheet" as="style" crossorigin
+        href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Premium Dynamic Background -->
+    <div class="bg-overlay"></div>
+    <div class="grid-bg"></div>
+
+    <div class="app-container">
+        <header>
+            <div class="logo-area">
+                <h1>Team Matcher</h1>
+                <p>드래그하여 팀을 구성하세요. 맨 위가 팀장입니다 👑</p>
+            </div>
+            <div class="controls">
+                <button id="addTeamBtn" class="btn btn-primary">+ 팀 추가</button>
+                <button id="screenshotBtn" class="btn btn-accent" title="현재 팀 구성을 이미지로 저장">📷 이미지로 저장</button>
+            </div>
+        </header>
+
+        <!-- Main Area: Teams Grid -->
+        <main id="teamsGrid" class="teams-grid">
+            <!-- Teams will be generated here -->
+            <div class="empty-placeholder">
+                <p>팀을 추가하여 시작하세요</p>
+            </div>
+        </main>
+
+        <!-- Bottom Drawer: Waiting List -->
+        <div class="bottom-drawer">
+            <div class="divider"></div>
+            <div class="drawer-header">
+                <h3>대기 명단 <span id="waitingCount" class="badge">0</span></h3>
+            </div>
+            <div id="waitingList" class="waiting-list" data-team-id="waiting">
+                <!-- Students will be loaded here -->
+                <p class="placeholder-text">명단 파일을 불러와주세요</p>
+            </div>
+        </div>
+        <footer>
+            <div class="footer-content">
+                <span class="company-logo">💠</span>
+                <p>Dooh Vote</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Drag & Drop Polyfill if needed (Using native mostly) -->
+    <script src="script.js"></script>
+</body>
+
+</html>
